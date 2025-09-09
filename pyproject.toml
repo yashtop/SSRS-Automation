@@ -1,0 +1,50 @@
+[tool.poetry]
+name = "ssrs-testing-framework"
+version = "0.1.0"
+description = "A multi-agent framework for testing SSRS reports for an Indian bank."
+authors = ["Jules <agent@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+
+# Core Orchestration
+celery = {extras = ["redis"], version = "^5.3.6"}
+flower = "^2.0.1"
+
+# Database & Data
+sqlalchemy = "^2.0.23"
+pyodbc = "^5.0.1"
+psycopg2-binary = "^2.9.9"
+pandas = "^2.1.1"
+
+# SSRS & Storage
+zeep = "^4.2.1"
+boto3 = "^1.28.79"
+
+# Config & Utilities
+python-dotenv = "^1.0.0"
+pyyaml = "^6.0.1"
+
+# Monitoring & Notifications
+prometheus-client = "^0.17.1"
+slack-sdk = "^3.24.0"
+
+# Report File Handling
+openpyxl = "^3.1.2"
+pypdf2 = "^3.0.1"
+pillow = "^10.1.0"
+imagehash = "^4.3.1"
+
+# UI Automation
+playwright = "^1.40.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+flake8 = "^6.1.0"
+black = "^23.10.1"
+pytest-cov = "^4.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
